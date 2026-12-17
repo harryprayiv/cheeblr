@@ -1,10 +1,11 @@
 cabal-version: 3.14
 name: cheeblr-backend
-version: 0.0.0.7
+version: 0.1.0.0
 category: web
 author: Harry Pray IV
 maintainer: harryprayiv@harryprayiv.com
 copyright: Harry Pray IV
+license: AGPL-3.0-or-later
 homepage: https://github.com/harryprayiv/cheelbr/backend
 bug-reports: https://github.com/harryprayiv/cheeblr/issues
 
@@ -230,7 +231,7 @@ test-suite cheeblr-unit-tests
         Test.App.CspSpec
         Test.App.MiddlewareSpec
     build-depends:
-        cheeblr-backend ^>=0.0.0.6
+        cheeblr-backend ^>=0.1.0.0
         , cheeblr-backend
         , hspec
         , hedgehog

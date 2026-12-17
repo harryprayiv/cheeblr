@@ -1,5 +1,10 @@
 package:
   name: cheeblr
+  publish:
+    # The version of your package. This follows semver rules, but with no
+    # prereleases - so only major.minor.patch.
+    version: 0.1.0
+    license: AGPL-3.0-or-later
   dependencies:
     - spec-node
     - aff: ">=7.1.0 <8.0.0"
@@ -41,7 +46,7 @@ package:
     - yoga-json: ">=5.1.0 <6.0.0"
 workspace:
   packageSet:
-    registry: 77.4.0
+    registry: 82.0.1
   extraPackages:
     money:
       git: "https://github.com/rowtype-yoga/purescript-money.git"
